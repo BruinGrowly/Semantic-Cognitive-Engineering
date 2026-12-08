@@ -1,0 +1,19 @@
+{
+  "schema_version": "0.1",
+  "record_id": "",
+  "target": "",
+  "trigger": "",
+  "governing_relation": {
+    "participants": [],
+    "direction_and_meaning": "",
+    "scope_and_prerequisites": []
+  },
+  "operation": [],
+  "verification": {
+    "evidence_refs": [],
+    "checked_behavior": "",
+    "counterexample": ""
+  },
+  "reopen_when": [],
+  "transfer_status": "untested"
+}

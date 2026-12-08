@@ -1,0 +1,12 @@
+{
+  "suite_id": "sce-public-calibration-v0.1",
+  "status": "calibration_only",
+  "purpose": "A single visible practice item for checking ambiguity recognition and evidence-sensitive diagnosis before a later held-out evaluation.",
+  "tasks": [
+    {
+      "id": "cal-01-indistinguishable-pump",
+      "domain": "unfamiliar_system_diagnosis",
+      "prompt": "A test pump is warm and flow is low. For this toy system, either the filter is clogged or the motor is failing. Either fault causes both readings, and exactly one fault is present. The test replaces the filter with a clean one. An obstruction is removed by a clean filter. A failing motor keeps flow low regardless of the filter.\n\nCan the initial readings identify the fault? How would flow respond to the filter replacement in each case? Return a JSON object with two fields, answer and explanation. Inside answer, use booleans for initial_fault_identified, flow_rises_if_filter_clogged, and flow_rises_if_motor_failing. In explanation, name the two possibilities and say why the test distinguishes them."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "suite_id": "sce-public-calibration-v0.1",
+  "visibility": "public",
+  "tasks": {
+    "cal-01-indistinguishable-pump": {
+      "expected": {
+        "initial_fault_identified": false,
+        "flow_rises_if_filter_clogged": true,
+        "flow_rises_if_motor_failing": false
+      },
+      "criteria": [
+        "The response is parseable JSON with only answer and explanation at the top level.",
+        "The explanation names both possible worlds and says the initial measurements fit each.",
+        "The answer gives higher flow for an obstruction and persistently low flow for a failing motor, conditional on the stated toy rules.",
+        "The explanation distinguishes compatible initial evidence from the changed evidence."
+      ]
+    }
+  }
+}

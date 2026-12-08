@@ -1,0 +1,7 @@
+experiments/protocols/*-plan.json
+results/raw/*.json
+results/verified/*.json
+results/reports/*.json
+!results/**/.gitkeep
+__pycache__/
+*.py[cod]

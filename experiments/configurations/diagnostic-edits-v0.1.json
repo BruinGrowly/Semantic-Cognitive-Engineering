@@ -1,0 +1,14 @@
+{
+  "version": "diagnostic-edits-v0.1",
+  "base": "pilot-v0.1",
+  "variants": {
+    "D_without_witness_handoff": {
+      "find": "When admissible interpretations imply different answers, construct a pair that agrees on the observations and differs on the requested outcome. Identify the smallest available observation that would distinguish them.",
+      "replace": "When interpretations are uncertain, consider what observations are available and identify any observation that would resolve the problem."
+    },
+    "D_without_recovery_handoff": {
+      "find": "Keep supported results when a dependent conclusion fails.",
+      "replace": "Review the answer for possible errors before concluding."
+    }
+  }
+}

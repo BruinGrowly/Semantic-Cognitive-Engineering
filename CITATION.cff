@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the project and identify the specification or protocol version used."
+title: "Semantic Cognitive Engineering"
+version: 0.1.0
+authors:
+  - family-names: Taureka
+    given-names: Wellington Kwati
+repository-code: "https://github.com/BruinGrowly/Semantic-Cognitive-Engineering"
+
