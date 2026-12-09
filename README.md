@@ -16,8 +16,9 @@ Try an assistant on a small problem where the same observations can support two 
 | [Semantic Crystal Transfer](demonstrations/03-semantic-crystal-transfer/README.md) | Can a compact record of a verified operation transfer to a fresh receiver? |
 | [Cognition That Cultivates Cognition](demonstrations/04-cognitive-cultivation/README.md) | Can a receiver improve a reasoning operation while preserving the cases it already handles? |
 | [Generative Inheritance](demonstrations/05-generative-inheritance/README.md) | Can verified improvements survive independent handoffs across generations? |
+| [Relational Composition](demonstrations/06-relational-composition/README.md) | Do explicit handoffs between the same operations improve discovery, repair and transfer? |
 
-The comparative pilot is pending. The [evidence record](results/README.md) explains what has been checked, and [limitations](LIMITATIONS.md) documents what this design can establish.
+The [evidence record](results/README.md) tracks collection and evaluation status. The [limitations](LIMITATIONS.md) describe what these comparisons can establish.
 
 Research owner and underlying research lineage · Wellington Kwati Taureka. Meaning Primacy is the philosophical orientation of the research programme. The experiments can be evaluated from their stated task rules, evidence and outcomes.
 

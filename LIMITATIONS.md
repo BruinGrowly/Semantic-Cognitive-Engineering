@@ -6,4 +6,5 @@
 - Explanation style can reveal a condition to a reviewer despite anonymized packets. Reviewers should report likely unblinding. Deterministic checks verify the specified answer fields. They leave support, scope and counterexample quality to rubric review.
 - Transfer claims require fresh receivers and unseen cases. A transcript, shared memory or a familiar benchmark can convey the answer by other means.
 - A weak representation can make two worlds with different answers indistinguishable. A correct outcome may be a qualified answer or a request for a discriminating observation.
+- The first composition suite presents its evidence stages in one prompt. Its scores can measure stage-conditional answers. A held-back intervention and a fresh transfer receiver are needed to observe chronological recovery and independent reuse. The public exercise supports a manual rehearsal.
 

@@ -12,3 +12,5 @@ The v0.1 scope is task-level organization in a fixed model. Wisdom contributes a
 
 [Machine-readable specification](sce-demonstrator-v0.1.json) · [Portable activation](activation.md)
 
+The Phase 2 [activation with routing](activation-with-routing.md) is generated from the same public specification. The original activation remains the operations-only control. See the [composition protocol](../experiments/protocols/composition-v0.2.md) for the ablations and matched conventional comparison.
+
