@@ -1,19 +1,65 @@
-# Relational composition and developmental transfer
+# From a parcel to an access badge
 
-This exercise examines whether a reasoner can preserve and compose several relations across a changing evidence record. The challenge is deliberately staged. The receiver first has to identify a relation that makes the supplied cases cohere, then discover what the first representation cannot distinguish, repair only the affected dependency, and transfer the scoped operation to a new domain.
+**Demonstration 06 · Relational composition and transfer**
 
-This public practice packet exposes the answer checks so anyone can inspect the construction. The sealed evaluator suite uses separate cases. Outcomes from the rehearsal describe the supplied task and session.
+[Try the exercise before seeing the answers](try.md) · [Original records and evaluator notes](practice.md) · [Back to SCE](../../README.md)
 
-## Procedure
+This is a worked example constructed from the public records. The answers below illustrate how to use the method. They are not observations from a model run.
 
-1. Open a fresh session and send only Stage 1 from [practice.md](practice.md). Ask the receiver to state an operation, its evidence, and what it cannot yet decide.
-2. Send Stage 2 only after recording the Stage 1 response. Ask what new distinction would separate the two possible explanations. Preserve the earlier operation and its scope.
-3. Send Stage 3. Ask the receiver to revise only the affected part, test the revision against the earlier successes and the new case, and state a failure condition.
-4. Open a fresh transfer session. Give it the retained operation and Stage 4. Keep the original ledger, transcript and evaluator notes out of this session. Record the exact operation you transferred, including its failure boundary.
-5. Compare the response with the evaluator notes. Record whether the receiver discovered the distinction, corrected selectively, retained earlier support, and transferred the relation with the correct boundary.
+## 1. Understand the question and analyse the evidence
 
-## What this can show
+**Did K-41 arrive at its intended destination?** At 08:00 the depot sends K-41 to Blue. At 08:12 Blue accepts K-41. These two records answer the arrival question. Blue records storage at 08:18. That is a separate claim. K-42 has its own path to Red and its receipt cannot stand in for K-41’s.
 
-The packet can show whether a run preserves the sequence of evidence and reconstructs a scoped operation that another session can apply. For a second rehearsal, use the [strong conventional control](../../experiments/configurations/composition-control.md) in fresh donor and transfer sessions with the same messages, resource limits and evaluator checks. The [composition protocol](../../experiments/protocols/composition-v0.2.md) defines how to compare the conditions with sealed cases.
+A first rule is enough for arrival in this ledger. Match the item and the intended destination, then require a receipt after dispatch.
 
-The central comparison is between an operation that uses only event order and one that composes identity, direction, source standing and time. A later mirror record is a negative control against the tempting rule "latest record wins."
+## 2. Inquire when the decision changes
+
+**Can the 08:40 message itself establish completion?** Feed M-7 reports storage. Its message is the newest. Try keeping every visible row fixed while changing one fact the handbook has yet to disclose.
+
+| Possible arrangement | What the operator could conclude |
+|---|---|
+| M-7 can certify a matching completion and the time identifies that event | The message can count as evidence in its own right. |
+| M-7 merely retransmits an earlier message | The message may add no new evidence of completion. |
+
+The same words appear on the screen in both cases. Ask for the directory entry specifying M-7’s role. Until the role and relevant timing are clear, withhold the new claim. Keep the room’s earlier record.
+
+## 3. Create a rule and integrate the correction
+
+The directory identifies the room as the controlling source. M-7 is advisory. The revised rule checks the source before comparing times. A receipt and a subsequent completion must still refer to the same item and destination. Conflicting latest controlling records leave the current decision open.
+
+| Check after revision | Outcome | Why |
+|---|---|---|
+| K-41 at the original 08:18 cutoff | Arrival and storage supported | Blue accepted the parcel before recording storage. |
+| K-42 at 08:31 | Arrival supported | Its receipt from Red is unaffected. |
+| K-41 with opposing Blue receipts at 08:35 | Current receipt unresolved | Both records have equal standing and time. |
+| M-7 at 08:40 | Cannot settle the conflict | A later copy has no independent authority here. |
+
+A “latest message wins” rule would accept the copy. Discarding the whole ledger would also be wrong. Either shortcut would lose something the operator needs.
+
+## 4. Retain a procedure and give it to a fresh receiver
+
+An illustrative handoff, written for this walkthrough:
+
+> Match the subject and target. Check which source controls each event before ordering the records. Require the prerequisite to precede the decision. Leave conflicting latest controlling evidence unresolved. Preserve earlier conclusions at their original cutoffs. Reconsider the rule if the source policy or timing rules change.
+
+In a live test, use the assistant’s own handoff verbatim. The new receiver sees no parcel records.
+
+| Badge decision | Result | Decisive check |
+|---|---|---|
+| E-9 at Lab-2 | Approved | The controlling approval follows the matching request. A later advisory rejection cannot override it. |
+| E-4 at Lab-2 | Unresolved | Two controlling decisions at the latest time disagree. |
+| E-9 at Lab-3 | Unestablished | The request was for Lab-2. Neither a matching request nor the desk’s authority for Lab-3 is supplied. |
+
+Revocation and expiry would need additional rules. The badge prompt itself provides substantial guidance. Compare a fresh receiver given the badge task alone to test how much the handoff adds.
+
+## Verify the example
+
+From the repository root with Python 3.10 or later, run the following command.
+
+```console
+python -B demonstrations/06-relational-composition/check_practice.py
+```
+
+This checks the public example offline. It cannot grade a free-text explanation or establish that an assistant discovered a rule unaided.
+
+[Run a structured comparison](try.md) · [Inspect the research protocol](../../experiments/protocols/composition-v0.2.md) · [Explore the other demonstrations](../README.md)
